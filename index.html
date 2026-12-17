@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kalkış Çizgisi — Fizik tabanlı araba yarışı videoları</title>
+<meta name="description" content="Kalkış Çizgisi, gerçek araç verileri ve fizik simülasyonuyla İstanbul'un gerçek yollarında drag ve pist yarışı videoları üretir.">
+<link rel="icon" type="image/png" sizes="1024x1024" href="icon.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+:root{--bg:#2a2b30;--paper:#f2f0e6;--ink:#1b1b1d;--acc:#ffb400}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--paper);line-height:1.6}
+header{max-width:960px;margin:0 auto;padding:28px 20px;display:flex;align-items:center;gap:16px}
+header img{width:64px;height:64px;border-radius:12px}header b{font-size:1.4em;letter-spacing:.5px}
+nav{margin-left:auto}nav a{color:var(--paper);margin-left:16px;text-decoration:none;opacity:.85}nav a:hover{opacity:1}
+main{max-width:960px;margin:0 auto;padding:0 20px 40px}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;align-items:center;padding:24px 0 40px}
+.hero h1{font-size:2.4em;line-height:1.15;margin:0 0 12px}.hero p{font-size:1.1em;opacity:.9}
+.hero img{width:100%;max-width:320px;justify-self:center;transform:rotate(-3deg)}
+.btn{display:inline-block;background:var(--acc);color:var(--ink);padding:10px 18px;border-radius:8px;font-weight:700;text-decoration:none;margin:8px 8px 0 0}
+section{background:var(--paper);color:var(--ink);border-radius:14px;padding:24px 28px;margin:20px 0}
+section h2{margin-top:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border-radius:10px;padding:16px}.card h3{margin:0 0 6px;font-size:1.05em}
+footer{max-width:960px;margin:0 auto;padding:24px 20px;opacity:.75;font-size:.9em}footer a{color:var(--paper)}
+@media(max-width:720px){.hero,.grid{grid-template-columns:1fr}.hero h1{font-size:1.8em}nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <img src="icon.png" alt="Kalkış Çizgisi logosu">
+  <b>KALKIŞ ÇİZGİSİ</b>
+  <nav><a href="#hakkinda">Hakkında</a><a href="#nasil">Nasıl çalışır</a><a href="#kanallar">Kanallar</a><a href="#iletisim">İletişim</a></nav>
+</header>
+<main>
+  <div class="hero">
+    <div>
+      <h1>Işık yeşile dönünce şehir susar.</h1>
+      <p>Kalkış Çizgisi; gerçek araç verileri ve fizik simülasyonuyla, İstanbul'un gerçek yollarında drag ve pist yarışı videoları üreten bir otomobil kanalıdır. Kazananı kimse seçmez: güç, ağırlık, lastik ve aerodinamik belirler.</p>
+      <a class="btn" href="https://www.youtube.com/@kalkiscizgisi">YouTube</a>
+      <a class="btn" href="https://www.instagram.com/kalkiscizgisi/">Instagram</a>
+      <a class="btn" href="https://www.tiktok.com/@kalkiscizgisi">TikTok</a>
+    </div>
+    <img src="icon.png" alt="">
+  </div>
+
+  <section id="hakkinda">
+    <h2>Hakkında</h2>
+    <p>Her video iki ya da daha fazla gerçek otomobili aynı şartlarda yarıştırır. Araçların beygir gücü, torku, ağırlığı, vites oranları ve aerodinamik değerleri üreticilerin yayımladığı verilerden alınır; yollar ve köprüler harita ile uydu verisinden modellenir. Sonuç bir oyuncu kararı değil, simülasyonun kendisidir.</p>
+    <p>Kanalda drag yarışları, yüklü (tuning) araç kapışmaları, Formula 1 efsaneleri ve İstanbul Park'ta pist yarışları yayımlanır.</p>
+  </section>
+
+  <section id="nasil">
+    <h2>Nasıl çalışır</h2>
+    <div class="grid">
+      <div class="card"><h3>1. Veri</h3><p>Araçların teknik verileri ve 0-100 / 0-200 süreleri toplanır, fizik modeli bu sürelere göre ayarlanır.</p></div>
+      <div class="card"><h3>2. Yarış</h3><p>Yarış Unreal Engine üzerinde fizik simülasyonuyla koşturulur; motor sesleri araçların motor tipine göre üretilir.</p></div>
+      <div class="card"><h3>3. Yayın</h3><p>Kurgulanan video, kanal sahibinin kendi hesaplarında YouTube, Instagram ve TikTok'ta yayımlanır.</p></div>
+    </div>
+  </section>
+
+  <section id="kanallar">
+    <h2>Kanallar</h2>
+    <p>YouTube: <a href="https://www.youtube.com/@kalkiscizgisi">@kalkiscizgisi</a><br>
+    Instagram: <a href="https://www.instagram.com/kalkiscizgisi/">@kalkiscizgisi</a><br>
+    TikTok: <a href="https://www.tiktok.com/@kalkiscizgisi">@kalkiscizgisi</a></p>
+    <p>TikTok entegrasyonu: kanal sahibi kendi TikTok hesabını TikTok ile giriş (Login Kit) üzerinden bağlar ve hazırlanan videoları Content Posting API ile yalnızca kendi hesabında yayımlar.</p>
+  </section>
+
+  <section id="iletisim">
+    <h2>İletişim</h2>
+    <p>Sorular ve iş birlikleri için Instagram üzerinden mesaj gönderebilirsiniz: <a href="https://www.instagram.com/kalkiscizgisi/">@kalkiscizgisi</a></p>
+  </section>
+</main>
+<footer>
+  © 2026 Kalkış Çizgisi · <a href="tiktok/privacy.html">Gizlilik Politikası</a> · <a href="tiktok/terms.html">Kullanım Şartları</a>
+</footer>
+</body>
+</html>
